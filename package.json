@@ -1,0 +1,15 @@
+{
+  "name": "k6-load-test-samples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small k6 examples covering HTTP methods and batched requests",
+  "scripts": {
+    "test:get": "k6 run src/load_scripts/get.js",
+    "test:post": "k6 run src/load_scripts/post.js",
+    "test:put": "k6 run src/load_scripts/put.js",
+    "test:patch": "k6 run src/load_scripts/patch.js",
+    "test:delete": "k6 run src/load_scripts/delete.js",
+    "test:batch": "k6 run src/load_scripts/batch.js",
+    "test:all": "npm run test:get && npm run test:post && npm run test:put && npm run test:patch && npm run test:delete && npm run test:batch"
+  }
+}
